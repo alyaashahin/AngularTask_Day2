@@ -1,0 +1,16 @@
+<div class="slider-container">
+
+  <div class="image-box">
+    <img [src]="images[currentIndex].url" alt="">
+  </div>
+
+  <h3>{{ images[currentIndex].title }}</h3>
+
+  <div class="buttons">
+    <button (click)="display()">Display</button>
+    <button (click)="stop()">Stop</button>
+    <button (click)="next()">Next</button>
+    <button (click)="prev()">Prev</button>
+  </div>
+
+</div>

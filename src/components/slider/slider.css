@@ -1,0 +1,26 @@
+.slider-container {
+  text-align: center;
+  padding-top: 70px;
+}
+
+.image-box {
+  width: 600px;
+  height: 300px;
+  margin: auto;
+  border: 2px solid #ccc;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+}
